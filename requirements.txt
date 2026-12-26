@@ -1,0 +1,13 @@
+# Direct dependencies used by Recon-X
+beautifulsoup4==4.14.3
+python-whois==0.9.6
+requests==2.34.2
+rich==15.0.0
+typer==0.25.1
+
+# The following packages were previously listed but are not imported
+# by any first-party source file:
+#   aiohttp==3.13.5
+#   dnspython==2.8.0
+# All remaining entries (click, idna, urllib3, etc.) are transitive
+# dependencies installed automatically by pip.
